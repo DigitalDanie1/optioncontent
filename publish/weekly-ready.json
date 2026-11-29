@@ -1,17 +1,16 @@
 {
-  "preparedAt": "2026-11-22T17:40:45.225Z",
-  "sourceWindowStart": "2026-11-16",
-  "sourceWindowEnd": "2026-11-22",
-  "snapshotAt": "2026-11-22T07:56:41.502Z",
-  "deliveryDate": "2026-11-23",
-  "configId": "2026-W48-review-2026-11-23",
-  "text": "assets/weekly/2026-W48-review-2026-11-23/telegram.txt",
-  "photo": "assets/weekly/2026-W48-review-2026-11-23/onepager-ko.png",
-  "englishPhoto": "assets/weekly/2026-W48-review-2026-11-23/onepager-en.png",
-  "englishText": "assets/weekly/2026-W48-review-2026-11-23/x.txt",
-  "sources": "sources/weekly/2026-11-23",
+  "preparedAt": "2026-11-29T10:36:03.833Z",
+  "sourceWindowStart": "2026-11-22",
+  "sourceWindowEnd": "2026-11-28",
+  "snapshotAt": "2026-11-29T08:38:49.611Z",
+  "deliveryDate": "2026-11-30",
+  "configId": "2026-W48-review-2026-11-29",
+  "text": "assets/weekly/2026-W48-review-2026-11-29/telegram.txt",
+  "photo": "assets/weekly/2026-W48-review-2026-11-29/onepager-ko.png",
+  "englishPhoto": "assets/weekly/2026-W48-review-2026-11-29/onepager-en.png",
+  "englishText": "assets/weekly/2026-W48-review-2026-11-29/x.txt",
+  "sources": "sources/weekly/2026-11-29",
   "limitations": [
-    "Official news Aevo unavailable: ValueError",
     "Binance spot check unavailable: HTTPError",
     "No executable quotes; payoff is an illustrative 100/95 debit-2 example.",
     "No exhaustive X timeline collection.",
@@ -20,33 +19,22 @@
   "news": [
     {
       "project": "Derive",
-      "date": "2026-11-18",
-      "url": "https://insights.derive.xyz/how-to-set-up-a-put-spread/",
-      "title": "How to Set Up a Put Spread",
+      "date": "2026-11-26",
+      "url": "https://insights.derive.xyz/coinroutes-ian-weisberger-and-derives-nick-forster-on-why-desks-trade-onchain-options/",
+      "title": "CoinRoutes’ Ian Weisberger and Derive’s Nick Forster on why desks trade onchain options",
       "source": "https://insights.derive.xyz/rss/",
-      "originalTitle": "How to Set Up a Put Spread",
-      "ko": "옵션 프로젝트의 새 공식 글을 확인했습니다. 발표 범위와 적용 조건은 원문에서 확인합니다.\n공식 제목: How to Set Up a Put Spread",
-      "en": "Official update: How to Set Up a Put Spread. Publication verified; read the source for product status and terms.",
-      "verify": "How to Set Up a Put Spread"
-    },
-    {
-      "project": "Hypercall",
-      "date": "2026-11-17",
-      "url": "https://blog.hypercall.xyz/sndk-stock-split/",
-      "title": "How Hypercall Handles the SNDK 8-for-1 Split",
-      "source": "https://blog.hypercall.xyz/",
-      "originalTitle": "How Hypercall Handles the SNDK 8-for-1 Split",
-      "ko": "옵션 프로젝트의 새 공식 글을 확인했습니다. 발표 범위와 적용 조건은 원문에서 확인합니다.\n공식 제목: How Hypercall Handles the SNDK 8-for-1 Split",
-      "en": "Official update: How Hypercall Handles the SNDK 8-for-1 Split. Publication verified; read the source for product status and terms.",
-      "verify": "How Hypercall Handles the SNDK 8-for-1 Split"
+      "originalTitle": "CoinRoutes’ Ian Weisberger and Derive’s Nick Forster on why desks",
+      "ko": "옵션 프로젝트의 새 공식 글을 확인했습니다. 발표 범위와 적용 조건은 원문에서 확인합니다.\n공식 제목: CoinRoutes’ Ian Weisberger and Derive’s Nick Forster on why desks",
+      "en": "Official update: CoinRoutes’ Ian Weisberger and Derive’s Nick Forster on why desks. Publication verified; read the source for product status and terms.",
+      "verify": "CoinRoutes’ Ian Weisberger and Derive’s Nick "
     }
   ],
   "macro": [],
   "hashes": {
-    "assets/weekly/2026-W48-review-2026-11-23/telegram.txt": "d98f2983f42348a148b61748aa38544a0ea6cc29e57f9bd5f7aa062021067876",
-    "assets/weekly/2026-W48-review-2026-11-23/onepager-ko.png": "99d5fc9e9b4b89eb0625a36c1f3fd55f2b4db91e8fa8f0c486ce1523dd350b1c",
-    "assets/weekly/2026-W48-review-2026-11-23/onepager-en.png": "357de9303bcc9ae78d8ca79265876016051a4fc566c7e5f01036f1e6c0391dec",
-    "assets/weekly/2026-W48-review-2026-11-23/x.txt": "a9c1e2eb9fb8f66a0e104505faa1c501ecc9a2a1f9f6a374ca73f89be18e9174"
+    "assets/weekly/2026-W48-review-2026-11-29/telegram.txt": "0f536c1686baae46198e1b96c99550ab6670b88539e1ff8bdfab42913d3e1ce1",
+    "assets/weekly/2026-W48-review-2026-11-29/onepager-ko.png": "7b0b9b79718ebac20bd17df4528ec7cd7e18dd1225d4ec4de34b4649f962e8c4",
+    "assets/weekly/2026-W48-review-2026-11-29/onepager-en.png": "750ffe56e25866cd9a0a9ab98db0185ece9c4b4961e25ee565d6f384c1bab928",
+    "assets/weekly/2026-W48-review-2026-11-29/x.txt": "61b6522f06fcd9aeb8044093dbb72b1a8eca393a4c5335c1109ab030f7941453"
   },
   "validated": true
 }
