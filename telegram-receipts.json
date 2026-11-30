@@ -97,5 +97,14 @@
         "at": "2026-11-23T08:44:39.857Z"
       }
     }
+  },
+  "fd5703de0b08cafe:2026-W49-review-2026-11-30": {
+    "digest": "cc873c9e70f181d401f5f0615524ac9eb2a915eb997dc145de8fa4ed2b7e46df",
+    "steps": {
+      "photo": {
+        "status": "sending",
+        "at": "2026-11-30T01:19:18.844Z"
+      }
+    }
   }
 }
