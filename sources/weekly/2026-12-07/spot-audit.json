@@ -1,0 +1,17 @@
+{
+  "checkedAt": "2026-12-06T18:36:02.102302+00:00",
+  "venues": {
+    "Coinbase": [
+      "DRV"
+    ],
+    "Gate": [
+      "AEVO",
+      "DRV",
+      "NUTS",
+      "SYN"
+    ]
+  },
+  "limits": [
+    "Binance spot check unavailable: HTTPError"
+  ]
+}

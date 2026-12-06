@@ -1,15 +1,15 @@
 {
-  "preparedAt": "2026-11-29T18:34:59.385358+00:00",
-  "sourceWindowStart": "2026-11-23",
-  "sourceWindowEnd": "2026-11-29",
-  "snapshotAt": "2026-11-29T08:38:49.611Z",
-  "deliveryDate": "2026-11-30",
-  "configId": "2026-W49-review-2026-11-30",
-  "text": "assets/weekly/2026-W49-review-2026-11-30/telegram.txt",
-  "photo": "assets/weekly/2026-W49-review-2026-11-30/onepager-ko.png",
-  "englishPhoto": "assets/weekly/2026-W49-review-2026-11-30/onepager-en.png",
-  "englishText": "assets/weekly/2026-W49-review-2026-11-30/x.txt",
-  "sources": "sources/weekly/2026-11-30",
+  "preparedAt": "2026-12-06T18:36:02.102302+00:00",
+  "sourceWindowStart": "2026-11-30",
+  "sourceWindowEnd": "2026-12-06",
+  "snapshotAt": "2026-12-06T08:45:50.425Z",
+  "deliveryDate": "2026-12-07",
+  "configId": "2026-W50-review-2026-12-07",
+  "text": "assets/weekly/2026-W50-review-2026-12-07/telegram.txt",
+  "photo": "assets/weekly/2026-W50-review-2026-12-07/onepager-ko.png",
+  "englishPhoto": "assets/weekly/2026-W50-review-2026-12-07/onepager-en.png",
+  "englishText": "assets/weekly/2026-W50-review-2026-12-07/x.txt",
+  "sources": "sources/weekly/2026-12-07",
   "limitations": [
     "Binance spot check unavailable: HTTPError",
     "No executable quotes; payoff is an illustrative 100/95 debit-2 example.",
@@ -18,16 +18,36 @@
   ],
   "news": [
     {
+      "project": "Hypercall",
+      "date": "2026-12-02",
+      "url": "https://blog.hypercall.xyz/block-mmp-for-rfq-v2/",
+      "title": "Block MMP: Fill Limits for RFQ V2 Makers",
+      "source": "https://blog.hypercall.xyz/",
+      "originalTitle": "Block MMP: Fill Limits for RFQ V2 Makers",
+      "ko": "옵션 프로젝트의 새 공식 글을 확인했습니다. 발표 범위와 적용 조건은 원문에서 확인합니다.\n공식 제목: Block MMP: Fill Limits for RFQ V2 Makers",
+      "en": "Official update: Block MMP: Fill Limits for RFQ V2 Makers. Publication verified; read the source for product status and terms.",
+      "verify": "Block MMP: Fill Limits for RFQ V2 Makers"
+    },
+    {
       "project": "Derive",
-      "date": "2026-11-26",
-      "url": "https://insights.derive.xyz/coinroutes-ian-weisberger-and-derives-nick-forster-on-why-desks-trade-onchain-options/",
-      "title": "CoinRoutes’ Ian Weisberger and Derive’s Nick Forster on why desks trade onchain options",
+      "date": "2026-11-30",
+      "url": "https://insights.derive.xyz/options-vaults-are-back/",
+      "title": "Options Vaults Are Back",
       "source": "https://insights.derive.xyz/rss/",
-      "originalTitle": "CoinRoutes’ Ian Weisberger and Derive’s Nick Forster on why desks",
-      "ko": "옵션 프로젝트의 새 공식 글을 확인했습니다. 발표 범위와 적용 조건은 원문에서 확인합니다.\n공식 제목: CoinRoutes’ Ian Weisberger and Derive’s Nick Forster on why desks",
-      "en": "Official update: CoinRoutes’ Ian Weisberger and Derive’s Nick Forster on why desks. Publication verified; read the source for product status and terms.",
-      "verify": "CoinRoutes’ Ian Weisberger and Derive’s Nick "
+      "originalTitle": "Options Vaults Are Back",
+      "ko": "옵션 프로젝트의 새 공식 글을 확인했습니다. 발표 범위와 적용 조건은 원문에서 확인합니다.\n공식 제목: Options Vaults Are Back",
+      "en": "Official update: Options Vaults Are Back. Publication verified; read the source for product status and terms.",
+      "verify": "Options Vaults Are Back"
     }
   ],
-  "macro": []
+  "macro": [
+    {
+      "date": "2026-12-08",
+      "endDate": "2026-12-09",
+      "ko": "FOMC 회의 · 미국 현지 날짜 12/8–9",
+      "en": "FOMC meeting · 2026-12-08 to 2026-12-09, US dates",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "verify": "8-9"
+    }
+  ]
 }
