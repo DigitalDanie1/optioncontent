@@ -112,5 +112,14 @@
         "at": "2026-11-30T01:19:26.257Z"
       }
     }
+  },
+  "fd5703de0b08cafe:2026-W50-review-2026-12-07": {
+    "digest": "1f8dcc657a5e5efb0f2bde6a6bf0648c001da7ff0b7cb396e62110dc3e511901",
+    "steps": {
+      "photo": {
+        "status": "sending",
+        "at": "2026-12-07T09:36:27.368Z"
+      }
+    }
   }
 }
