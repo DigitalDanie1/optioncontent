@@ -117,8 +117,9 @@
     "digest": "1f8dcc657a5e5efb0f2bde6a6bf0648c001da7ff0b7cb396e62110dc3e511901",
     "steps": {
       "photo": {
-        "status": "sending",
-        "at": "2026-12-07T09:36:27.368Z"
+        "status": "sent",
+        "message_id": 32,
+        "at": "2026-12-07T09:36:31.657Z"
       }
     }
   }
