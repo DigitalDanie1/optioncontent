@@ -1,15 +1,15 @@
 {
-  "preparedAt": "2026-12-13T10:28:35.266Z",
-  "sourceWindowStart": "2026-12-06",
-  "sourceWindowEnd": "2026-12-12",
-  "snapshotAt": "2026-12-12T15:31:58.641Z",
+  "preparedAt": "2026-12-14T01:38:29.864Z",
+  "sourceWindowStart": "2026-12-07",
+  "sourceWindowEnd": "2026-12-13",
+  "snapshotAt": "2026-12-13T18:19:08.005Z",
   "deliveryDate": "2026-12-14",
-  "configId": "2026-W50-review-2026-12-13",
-  "text": "assets/weekly/2026-W50-review-2026-12-13/telegram.txt",
-  "photo": "assets/weekly/2026-W50-review-2026-12-13/onepager-ko.png",
-  "englishPhoto": "assets/weekly/2026-W50-review-2026-12-13/onepager-en.png",
-  "englishText": "assets/weekly/2026-W50-review-2026-12-13/x.txt",
-  "sources": "sources/weekly/2026-12-13",
+  "configId": "2026-W51-review-2026-12-14",
+  "text": "assets/weekly/2026-W51-review-2026-12-14/telegram.txt",
+  "photo": "assets/weekly/2026-W51-review-2026-12-14/onepager-ko.png",
+  "englishPhoto": "assets/weekly/2026-W51-review-2026-12-14/onepager-en.png",
+  "englishText": "assets/weekly/2026-W51-review-2026-12-14/x.txt",
+  "sources": "sources/weekly/2026-12-14",
   "limitations": [
     "Binance spot check unavailable: HTTPError",
     "No executable quotes; payoff is an illustrative 100/95 debit-2 example.",
@@ -42,10 +42,10 @@
   ],
   "macro": [],
   "hashes": {
-    "assets/weekly/2026-W50-review-2026-12-13/telegram.txt": "4607280f7425f4c1d900f0e2bef5823145d15abe59dd987957aecb76edc83b1b",
-    "assets/weekly/2026-W50-review-2026-12-13/onepager-ko.png": "c61e6d37d3b577b74e5aed30ec53b366869c0fda600a3e4af06d23181a6385a1",
-    "assets/weekly/2026-W50-review-2026-12-13/onepager-en.png": "6a2e3f99fe726e06d8ea19730712605bb740eb55c9243236cfac874aa3edd587",
-    "assets/weekly/2026-W50-review-2026-12-13/x.txt": "d2ca7b04241e91ea7537276eb804d2916a062cc8696ef535923954288bb625f6"
+    "assets/weekly/2026-W51-review-2026-12-14/telegram.txt": "04d5615abf4b4fbd69bdb417589a34ac3fe60b6d65e2ef54fd58c5846f12a98b",
+    "assets/weekly/2026-W51-review-2026-12-14/onepager-ko.png": "0ee9ca3a188e3bb2488d8ac000fdc86c2ad4564a441b43f6420d9b6a82456f18",
+    "assets/weekly/2026-W51-review-2026-12-14/onepager-en.png": "d82a4b3544fee7648697ea8102a846f681a2f77721e73175b2df9f7e9d5c2994",
+    "assets/weekly/2026-W51-review-2026-12-14/x.txt": "81797bb2d10b86bc9c6a14f1c3bf80faa815b2d0a473a53f16497b785741dce6"
   },
   "validated": true
 }

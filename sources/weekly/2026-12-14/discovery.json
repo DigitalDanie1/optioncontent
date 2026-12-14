@@ -1,0 +1,30 @@
+{
+  "checkedAt": "2026-12-14T01:38:22.300761+00:00",
+  "automatic": true,
+  "news": [
+    {
+      "project": "Derive",
+      "date": "2026-12-10",
+      "url": "https://insights.derive.xyz/arkis-brings-derive-to-the-institutional-trading-desk/",
+      "title": "Arkis brings Derive to the institutional trading desk",
+      "source": "https://insights.derive.xyz/rss/",
+      "originalTitle": "Arkis brings Derive to the institutional trading desk",
+      "ko": "옵션 프로젝트의 새 공식 글을 확인했습니다. 발표 범위와 적용 조건은 원문에서 확인합니다.\n공식 제목: Arkis brings Derive to the institutional trading desk",
+      "en": "Official update: Arkis brings Derive to the institutional trading desk. Publication verified; read the source for product status and terms.",
+      "verify": "Arkis brings Derive to the institutional trad"
+    },
+    {
+      "project": "Hypercall",
+      "date": "2026-12-07",
+      "url": "https://blog.hypercall.xyz/31-new-options-markets/",
+      "title": "31 New Options Markets on Hypercall",
+      "source": "https://blog.hypercall.xyz/",
+      "originalTitle": "31 New Options Markets on Hypercall",
+      "ko": "옵션 프로젝트의 새 공식 글을 확인했습니다. 발표 범위와 적용 조건은 원문에서 확인합니다.\n공식 제목: 31 New Options Markets on Hypercall",
+      "en": "Official update: 31 New Options Markets on Hypercall. Publication verified; read the source for product status and terms.",
+      "verify": "31 New Options Markets on Hypercall"
+    }
+  ],
+  "events": [],
+  "limits": []
+}
