@@ -132,8 +132,9 @@
     "digest": "45d56aac87719b7fe613f16688bd5c7b39b1031ff39be2e935b0a369edf26213",
     "steps": {
       "photo": {
-        "status": "sending",
-        "at": "2026-12-14T04:41:14.194Z"
+        "status": "sent",
+        "message_id": 34,
+        "at": "2026-12-14T04:41:18.260Z"
       }
     }
   }
