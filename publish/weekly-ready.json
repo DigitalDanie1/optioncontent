@@ -1,51 +1,28 @@
 {
-  "preparedAt": "2026-12-14T01:38:29.864Z",
-  "sourceWindowStart": "2026-12-07",
-  "sourceWindowEnd": "2026-12-13",
-  "snapshotAt": "2026-12-13T18:19:08.005Z",
-  "deliveryDate": "2026-12-14",
-  "configId": "2026-W51-review-2026-12-14",
-  "text": "assets/weekly/2026-W51-review-2026-12-14/telegram.txt",
-  "photo": "assets/weekly/2026-W51-review-2026-12-14/onepager-ko.png",
-  "englishPhoto": "assets/weekly/2026-W51-review-2026-12-14/onepager-en.png",
-  "englishText": "assets/weekly/2026-W51-review-2026-12-14/x.txt",
-  "sources": "sources/weekly/2026-12-14",
+  "preparedAt": "2026-12-20T10:30:08.048Z",
+  "sourceWindowStart": "2026-12-13",
+  "sourceWindowEnd": "2026-12-19",
+  "snapshotAt": "2026-12-20T06:08:31.286Z",
+  "deliveryDate": "2026-12-21",
+  "configId": "2026-W51-review-2026-12-20",
+  "text": "assets/weekly/2026-W51-review-2026-12-20/telegram.txt",
+  "photo": "assets/weekly/2026-W51-review-2026-12-20/onepager-ko.png",
+  "englishPhoto": "assets/weekly/2026-W51-review-2026-12-20/onepager-en.png",
+  "englishText": "assets/weekly/2026-W51-review-2026-12-20/x.txt",
+  "sources": "sources/weekly/2026-12-20",
   "limitations": [
     "Binance spot check unavailable: HTTPError",
     "No executable quotes; payoff is an illustrative 100/95 debit-2 example.",
     "No exhaustive X timeline collection.",
     "No new video produced."
   ],
-  "news": [
-    {
-      "project": "Derive",
-      "date": "2026-12-10",
-      "url": "https://insights.derive.xyz/arkis-brings-derive-to-the-institutional-trading-desk/",
-      "title": "Arkis brings Derive to the institutional trading desk",
-      "source": "https://insights.derive.xyz/rss/",
-      "originalTitle": "Arkis brings Derive to the institutional trading desk",
-      "ko": "옵션 프로젝트의 새 공식 글을 확인했습니다. 발표 범위와 적용 조건은 원문에서 확인합니다.\n공식 제목: Arkis brings Derive to the institutional trading desk",
-      "en": "Official update: Arkis brings Derive to the institutional trading desk. Publication verified; read the source for product status and terms.",
-      "verify": "Arkis brings Derive to the institutional trad"
-    },
-    {
-      "project": "Hypercall",
-      "date": "2026-12-07",
-      "url": "https://blog.hypercall.xyz/31-new-options-markets/",
-      "title": "31 New Options Markets on Hypercall",
-      "source": "https://blog.hypercall.xyz/",
-      "originalTitle": "31 New Options Markets on Hypercall",
-      "ko": "옵션 프로젝트의 새 공식 글을 확인했습니다. 발표 범위와 적용 조건은 원문에서 확인합니다.\n공식 제목: 31 New Options Markets on Hypercall",
-      "en": "Official update: 31 New Options Markets on Hypercall. Publication verified; read the source for product status and terms.",
-      "verify": "31 New Options Markets on Hypercall"
-    }
-  ],
+  "news": [],
   "macro": [],
   "hashes": {
-    "assets/weekly/2026-W51-review-2026-12-14/telegram.txt": "04d5615abf4b4fbd69bdb417589a34ac3fe60b6d65e2ef54fd58c5846f12a98b",
-    "assets/weekly/2026-W51-review-2026-12-14/onepager-ko.png": "0ee9ca3a188e3bb2488d8ac000fdc86c2ad4564a441b43f6420d9b6a82456f18",
-    "assets/weekly/2026-W51-review-2026-12-14/onepager-en.png": "d82a4b3544fee7648697ea8102a846f681a2f77721e73175b2df9f7e9d5c2994",
-    "assets/weekly/2026-W51-review-2026-12-14/x.txt": "81797bb2d10b86bc9c6a14f1c3bf80faa815b2d0a473a53f16497b785741dce6"
+    "assets/weekly/2026-W51-review-2026-12-20/telegram.txt": "24657ec99e6a95267946449eb457614ab8d895f08b9191e3c3c5c047ec2b7bd8",
+    "assets/weekly/2026-W51-review-2026-12-20/onepager-ko.png": "7fa448cf0a34e044b8a03c9bd8906813c851ac4fcfc86fab85e8343f3bd56a86",
+    "assets/weekly/2026-W51-review-2026-12-20/onepager-en.png": "f817b8d11697d11a5e16f79700093173ff4b3ee3d1a68433e158f4a661ca9ed9",
+    "assets/weekly/2026-W51-review-2026-12-20/x.txt": "b77f34d2421da142dd5360d5235d464d796b1b22ce2d61eecaeac0928f274794"
   },
   "validated": true
 }
