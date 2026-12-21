@@ -142,5 +142,14 @@
         "at": "2026-12-14T04:41:20.760Z"
       }
     }
+  },
+  "fd5703de0b08cafe:2026-W51-review-2026-12-20": {
+    "digest": "beb694f2efd9c99c02916eca03fe69c3900af02e0cdf41e8e76d2be9ce22b59d",
+    "steps": {
+      "photo": {
+        "status": "sending",
+        "at": "2026-12-21T01:25:53.273Z"
+      }
+    }
   }
 }
