@@ -1,15 +1,15 @@
 {
-  "preparedAt": "2026-12-20T15:36:33.731Z",
-  "sourceWindowStart": "2026-12-13",
-  "sourceWindowEnd": "2026-12-19",
-  "snapshotAt": "2026-12-20T06:08:31.286Z",
-  "deliveryDate": "2026-12-21",
-  "configId": "2026-W51-review-2026-12-20",
-  "text": "assets/weekly/2026-W51-review-2026-12-20/telegram.txt",
-  "photo": "assets/weekly/2026-W51-review-2026-12-20/onepager-ko.png",
-  "englishPhoto": "assets/weekly/2026-W51-review-2026-12-20/onepager-en.png",
-  "englishText": "assets/weekly/2026-W51-review-2026-12-20/x.txt",
-  "sources": "sources/weekly/2026-12-20",
+  "preparedAt": "2026-12-27T16:50:54.982Z",
+  "sourceWindowStart": "2026-12-21",
+  "sourceWindowEnd": "2026-12-27",
+  "snapshotAt": "2026-12-27T07:03:01.361Z",
+  "deliveryDate": "2026-12-28",
+  "configId": "2026-W53-review-2026-12-28",
+  "text": "assets/weekly/2026-W53-review-2026-12-28/telegram.txt",
+  "photo": "assets/weekly/2026-W53-review-2026-12-28/onepager-ko.png",
+  "englishPhoto": "assets/weekly/2026-W53-review-2026-12-28/onepager-en.png",
+  "englishText": "assets/weekly/2026-W53-review-2026-12-28/x.txt",
+  "sources": "sources/weekly/2026-12-28",
   "limitations": [
     "Binance spot check unavailable: HTTPError",
     "No executable quotes; payoff is an illustrative 100/95 debit-2 example.",
@@ -19,10 +19,10 @@
   "news": [],
   "macro": [],
   "hashes": {
-    "assets/weekly/2026-W51-review-2026-12-20/telegram.txt": "24657ec99e6a95267946449eb457614ab8d895f08b9191e3c3c5c047ec2b7bd8",
-    "assets/weekly/2026-W51-review-2026-12-20/onepager-ko.png": "7fa448cf0a34e044b8a03c9bd8906813c851ac4fcfc86fab85e8343f3bd56a86",
-    "assets/weekly/2026-W51-review-2026-12-20/onepager-en.png": "f817b8d11697d11a5e16f79700093173ff4b3ee3d1a68433e158f4a661ca9ed9",
-    "assets/weekly/2026-W51-review-2026-12-20/x.txt": "b77f34d2421da142dd5360d5235d464d796b1b22ce2d61eecaeac0928f274794"
+    "assets/weekly/2026-W53-review-2026-12-28/telegram.txt": "dabd2221db66dfe04c4d445e3a09485406320fba3cdfea69cd8703ac1fb4f3fe",
+    "assets/weekly/2026-W53-review-2026-12-28/onepager-ko.png": "9228395ec14dddf0d8dc6c5ba10d698b8225b6534af5ebb552c2bf3d61fab702",
+    "assets/weekly/2026-W53-review-2026-12-28/onepager-en.png": "27ca158be6baf26f16b72cb0e86ffc9923646167e978ede40bd7283c7cb8623a",
+    "assets/weekly/2026-W53-review-2026-12-28/x.txt": "43491668ca43c47135f9f9356ed521f076cb7b7590c7cb63f37f6e247462fb79"
   },
   "validated": true
 }

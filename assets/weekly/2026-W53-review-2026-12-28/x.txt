@@ -1,0 +1,60 @@
+Onchain Options Weekly | 2026-W53
+
+Metrics as of 12/27 15:03 SGT. Source-backed project review, conditional strategy education and macro watch.
+
+Options, every week — defidaniel.
+
+---
+
+Derive / DRV
+Price $0.328894
+Rolling 7D options notional: $820.30M
+
+OPSHNZ snapshot: 12/27 15:03 SGT. Missing volume is not zero.
+
+---
+
+Aevo / AEVO
+Price $0.01500269
+Rolling 7D options notional: $33.71M
+
+OPSHNZ snapshot: 12/27 15:03 SGT. Missing volume is not zero.
+
+---
+
+Thetanuts / NUTS
+Price $0.00092138
+Rolling 7D options notional: $254,194
+
+OPSHNZ snapshot: 12/27 15:03 SGT. Missing volume is not zero.
+
+---
+
+Hypercall / SYN
+Price $0.078792
+Rolling 7D options notional: $75.33M
+
+OPSHNZ snapshot: 12/27 15:03 SGT. Missing volume is not zero.
+
+---
+
+BTC 30D IV 58.65% / RV 84.57%
+As of 12/27 15:05 SGT.
+
+Historical realised volatility is not a forecast. This comparison alone does not establish a short-volatility edge.
+
+---
+
+Illustrative bear put spread:
+Buy 100 put, sell 95 put, pay net 2. Same underlying/expiry, equal size.
+
+Expiry max loss 2; max profit 3; break-even 98. Not live prices. Fees/slippage excluded.
+
+---
+
+SWOT | Bear put spread
+
+S: capped loss, lower debit than a standalone put.
+W: theta decay, capped gain.
+O: reassess after a confirmed breakdown.
+T: rebound, IV decline, poor leg execution.
